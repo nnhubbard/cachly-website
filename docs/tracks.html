@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-3DP48K9ZV9"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-3DP48K9ZV9');
+  </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tracks — Cachly Documentation</title>
+  <meta name="description" content="Record a GPS track of your caching trip or import GPX tracks in Cachly Pro, with elevation and speed graphs, waypoints, trim and split tools, a Live Activity and Apple Health.">
+  <link rel="canonical" href="https://www.cachly.com/docs/tracks.html">
+  <meta property="og:title" content="Tracks — Cachly Documentation">
+  <meta property="og:description" content="Record a GPS track of your caching trip or import GPX tracks in Cachly Pro, with elevation and speed graphs, waypoints, trim and split tools, a Live Activity and Apple Health.">
+  <meta property="og:url" content="https://www.cachly.com/docs/tracks.html">
+  <meta property="og:site_name" content="Cachly User Guide">
+  <meta property="og:type" content="article">
+  <meta property="og:image" content="https://www.cachly.com/docs/assets/logo.png">
+  <meta name="twitter:card" content="summary">
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "TechArticle",
+   "headline": "Tracks",
+   "description": "Record a GPS track of your caching trip or import GPX tracks in Cachly Pro, with elevation and speed graphs, waypoints, trim and split tools, a Live Activity and Apple Health.",
+   "url": "https://www.cachly.com/docs/tracks.html",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@type": "WebSite",
+    "name": "Cachly User Guide",
+    "url": "https://www.cachly.com/docs/"
+   },
+   "about": {
+    "@type": "MobileApplication",
+    "name": "Cachly",
+    "operatingSystem": "iOS",
+    "url": "https://www.cachly.com/"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Docs",
+     "item": "https://www.cachly.com/docs/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Tracks",
+     "item": "https://www.cachly.com/docs/tracks.html"
+    }
+   ]
+  }
+ ]
+}
+  </script>
+  <link rel="stylesheet" href="assets/cachly-docs.css?v=11">
+</head>
+<body data-page="tracks">
+  <header class="doc-header">
+    <button class="icon-btn menu-toggle" aria-label="Open menu"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+    <a class="brand" href="index.html"><img class="brand-logo" src="assets/logo.png" alt="Cachly logo" width="45" height="36"><span class="brand-sub">Cachly &mdash; User Guide</span></a>
+    <div class="header-spacer"></div>
+    <button class="search-trigger" aria-label="Search"><svg class="search-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg><span class="search-label">Search the docs</span><span class="kbd-hint">&#8984;K</span></button>
+    <div class="translate-wrap">
+      <button class="icon-btn translate-toggle" aria-label="Translate this page" title="Translate this page" aria-haspopup="menu" aria-expanded="false"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></button>
+    </div>
+    <button class="icon-btn theme-toggle" aria-label="Toggle dark mode"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button>
+  </header>
+  <div class="scrim" id="scrim"></div>
+  <div class="doc-shell">
+    <aside class="doc-sidebar" id="sidebar"></aside>
+    <main class="doc-content">
+      <article class="doc-article">
+        <div class="breadcrumb"><a href="index.html">Docs</a> &rsaquo; Tracks</div>
+        <h1>Tracks</h1>
+        <p class="doc-lead">Record where you go and import GPX tracks, then see them on any map with their distance, time, speed and elevation. New in Cachly 8.3.</p>
+        <h2 id="overview">What Tracks Are</h2>
+<div class="shots">
+<figure class="shot"><img loading="lazy" src="assets/screenshots/tracks-saved-on-map.jpg" alt="A recorded track on the Live map, drawn in its own color with its waypoints and start and end dots." width="248"><figcaption>A recorded track on the Live map, drawn in its own color with its waypoints and start and end dots.</figcaption></figure>
+</div>
+        <p>A <strong>track</strong> is the line of a trip on the map: every place you went, in order, with the distance, time, speed and elevation worked out from it. Cachly has two kinds, and they live side by side on the same <a href="#tracks-screen">Tracks screen</a>:</p>
+        <ul>
+          <li><strong>Recorded tracks</strong> &mdash; Cachly follows your GPS position while you walk, run, hike or ride and draws the line as you go.</li>
+          <li><strong>Imported tracks</strong> &mdash; a track or route from a <strong>GPX file</strong>: a trail you downloaded, a route planned in another app, or a recording from a GPS unit or watch.</li>
+        </ul>
+        <p>Any track can be shown on the map while you cache, so you can follow a trail to the next cache or find your way back along the path you came in on. Tracks are drawn on every map type &mdash; Apple Maps, Google Maps, <a href="offline-maps.html">Pro Offline Maps</a>, OpenStreetMap and custom tile maps &mdash; and several tracks can be on the map at once.</p>
+        <div class="callout pro">
+          <span class="callout-icon" aria-hidden="true">&#11088;</span>
+          <div class="callout-body">Tracks are a <span class="pro-badge">PRO</span> feature, added in Cachly&nbsp;8.3. Recording, importing and the Tracks screen all need a <a href="cachly-pro.html">Cachly Pro</a> subscription; the Offline Maps only plan does not include them. Without Cachly Pro, the <strong>Record Track</strong> map button and the <strong>Tracks</strong> row on the More tab open the Cachly Pro screen.</div>
+        </div>
+
+        <h2 id="recording">Recording a Track</h2>
+<div class="shots">
+<figure class="shot"><img loading="lazy" src="assets/screenshots/tracks-record-ready.jpg" alt="Tap Record Track in the tool stack and the recording card slides up, ready to record." width="248"><figcaption>Tap Record Track in the tool stack and the recording card slides up, ready to record.</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="assets/screenshots/tracks-recording-card.jpg" alt="Recording: the path is drawn in red as you go, and the card shows moving time, distance and elevation gain." width="248"><figcaption>Recording: the path is drawn in red as you go, and the card shows moving time, distance and elevation gain.</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="assets/screenshots/tracks-recording-map.jpg" alt="With the card hidden, a timer pill at the top left shows the recording is still running." width="248"><figcaption>With the card hidden, a timer pill at the top left shows the recording is still running.</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="assets/screenshots/tracks-recording-navigate.jpg" alt="The recording carries on while you navigate to a cache: the same line and timer appear on the Navigate screen." width="248"><figcaption>The recording carries on while you navigate to a cache: the same line and timer appear on the Navigate screen.</figcaption></figure>
+</div>
+        <p>Every map with caches on it has a <strong>Record Track</strong> button (a play symbol in a circle) in the <a href="map.html#map-controls">tool stack</a>, between Reload Geocaches and Proximity Alert. To record:</p>
+        <ol>
+          <li>Tap <strong>Record Track</strong>. A recording card slides up from the bottom of the map showing <em>Ready to record</em>, with <strong>Time</strong>, <strong>Distance</strong> and <strong>Elev. gain</strong> all at zero.</li>
+          <li>Tap the green <strong>Start Recording</strong> button. Recording starts straight away &mdash; the status changes to <em>Recording</em> with a flashing red dot, and the Record Track button turns red.</li>
+          <li>Go caching. Your path is drawn as a <strong>red line</strong> that always reaches your current position, and a <strong>green dot</strong> marks where the track started.</li>
+        </ol>
+        <p>The card is not a pop-up: the map behind it stays fully usable, so you can pan, zoom, open caches, log finds and navigate while the recording runs. The three figures update live:</p>
+        <ul>
+          <li><strong>Time</strong> &mdash; your <em>moving</em> time. It stops counting while the recording is <a href="#auto-pause">auto-paused</a>.</li>
+          <li><strong>Distance</strong> &mdash; to two decimals, in miles or kilometers to match your <a href="settings.html#general">units setting</a>.</li>
+          <li><strong>Elev. gain</strong> &mdash; the total climb so far, in feet or meters.</li>
+        </ul>
+        <p>To get the card out of the way, swipe it down or tap <strong>Record Track</strong> again. While a recording is running with the card hidden, a small <strong>timer pill</strong> at the top left of the map shows the status dot and the time; tap the pill (or the Record Track button) to bring the card back. The card also steps aside by itself when you switch the map to the list or the compass.</p>
+        <p>Recording continues when you leave the map, switch to another app or lock your iPhone &mdash; iOS shows its location indicator while it does. The recording belongs to the whole app rather than to one map, so the same line and card appear on the Live map, on an offline list&rsquo;s map and on the Navigate screen.</p>
+        <div class="callout tip">
+          <span class="callout-icon" aria-hidden="true">&#128161;</span>
+          <div class="callout-body"><strong>Tap the green start dot</strong> while recording to see its coordinates, then tap <strong>&hellip;</strong> for <strong>Navigate to Location</strong> or <strong>Copy Coordinates</strong> &mdash; the quickest way back to where you parked.</div>
+        </div>
+
+        <h2 id="auto-pause">Auto-Pause</h2>
+<div class="shots">
+<figure class="shot"><img loading="lazy" src="assets/screenshots/tracks-auto-paused.jpg" alt="Standing still: the status changes to Auto-paused and the time stops until you move on." width="248"><figcaption>Standing still: the status changes to Auto-paused and the time stops until you move on.</figcaption></figure>
+</div>
+        <p>There is no pause button to remember. Instead Cachly pauses by itself when you stop moving, so time spent searching for a cache, signing a log or eating lunch does not count against your moving time or speed.</p>
+        <ul>
+          <li>After about <strong>10 seconds of standing still</strong> the status changes to <em>Auto-paused</em> with a steady yellow dot and the time stops.</li>
+          <li>As soon as you <strong>walk on</strong> &mdash; a couple of seconds at walking pace, or about 15&nbsp;m (50&nbsp;ft) from where you stopped &mdash; recording resumes on its own.</li>
+        </ul>
+        <p>Auto-Pause is on by default. To count the whole time instead, switch it off under <a href="#settings">Tracks settings</a>; the change applies immediately, even to a recording that is already running. The <a href="#track-details">track details</a> always show both figures: <strong>Elapsed Time</strong> (start to finish) and <strong>Moving Time</strong> (with the pauses taken out).</p>
+
+        <h2 id="waypoints-while-recording">Adding Waypoints While Recording</h2>
+<div class="shots">
+<figure class="shot"><img loading="lazy" src="assets/screenshots/tracks-add-waypoint.jpg" alt="Add Waypoint asks for a name and an optional description; the waypoint is placed where you were standing." width="248"><figcaption>Add Waypoint asks for a name and an optional description; the waypoint is placed where you were standing.</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="assets/screenshots/tracks-record-menu.jpg" alt="Long-press Record Track for the Tracks menu: Add Waypoint, Remove Track and View All Tracks." width="248"><figcaption>Long-press Record Track for the Tracks menu: Add Waypoint, Remove Track and View All Tracks.</figcaption></figure>
+</div>
+        <p>Mark a spot without stopping the recording &mdash; where you parked, a stage of a multi-cache, a trail junction, a good viewpoint:</p>
+        <ol>
+          <li>Tap the <strong>waypoint button</strong> (a pin with a plus) on the recording card, or long-press <strong>Record Track</strong> and choose <strong>Add Waypoint</strong>.</li>
+          <li>In the <strong>Add Waypoint</strong> alert, type a name (leave it empty to accept <em>Waypoint 1</em>, <em>Waypoint 2</em>, &hellip;) and, if you like, a description.</li>
+          <li>Tap <strong>Add</strong>.</li>
+        </ol>
+        <p>The waypoint is placed where you were standing when the alert opened, so there is no rush to finish typing. It appears on the map as a red pin and is saved with the track. Tap a waypoint pin and then <strong>&hellip;</strong> for its options &mdash; see <a href="#track-waypoints">Track Waypoints</a>.</p>
+
+        <h2 id="saving">Stopping and Saving</h2>
+<div class="shots">
+<figure class="shot"><img loading="lazy" src="assets/screenshots/tracks-stop-alert.jpg" alt="Stop asks for confirmation before the recording ends." width="248"><figcaption>Stop asks for confirmation before the recording ends.</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="assets/screenshots/tracks-save-activity.png" alt="The Save Activity screen: name, notes, the activity type (with Save Health Data on) and Discard Activity." width="248"><figcaption>The Save Activity screen: name, notes, the activity type (with Save Health Data on) and Discard Activity.</figcaption></figure>
+</div>
+        <p>Tap the red <strong>Stop</strong> button on the recording card and confirm with <strong>Stop</strong>. The <strong>Save Activity</strong> screen opens:</p>
+        <ul>
+          <li><strong>Name</strong> &mdash; leave it empty to use the default, <em>Track</em> followed by the date and time the recording started.</li>
+          <li><strong>Notes</strong> &mdash; anything you want to remember about the trip. Notes are searchable on the Tracks screen.</li>
+          <li><strong>Activity Type</strong> &mdash; <strong>Walk</strong>, <strong>Run</strong>, <strong>Hike</strong> or <strong>Bike Ride</strong>. This section only appears when <a href="#apple-health">Save Health Data</a> is on, because the type is used for the workout saved to Apple Health.</li>
+          <li><strong>Discard Activity</strong> &mdash; throws the recording away after a confirmation. This cannot be undone.</li>
+        </ul>
+        <p>Tap <strong>Save</strong> to keep the track. The red live line is replaced by the saved track in its own color, already on the map, and the track is added to the <a href="#tracks-screen">Tracks screen</a>.</p>
+        <div class="callout note">
+          <span class="callout-icon" aria-hidden="true">&#8505;</span>
+          <div class="callout-body">The recording keeps running while the Save Activity screen is open. <strong>Cancel</strong> closes the screen and carries on recording &mdash; nothing is lost if you tapped Stop by mistake. A recording with fewer than two locations has nothing to save, and Cachly tells you so.</div>
+        </div>
+
+        <h2 id="live-activity">Live Activity: Lock Screen and Dynamic Island</h2>
+<div class="shots">
+<figure class="shot" style="width:330px"><img loading="lazy" src="assets/screenshots/tracks-live-activity-crop.png" alt="On the Lock Screen: time, distance and elevation gain without unlocking." width="330"><figcaption>On the Lock Screen: time, distance and elevation gain without unlocking.</figcaption></figure>
+<figure class="shot" style="width:330px"><img loading="lazy" src="assets/screenshots/tracks-live-activity-paused-crop.png" alt="The card turns yellow while the recording is auto-paused." width="330"><figcaption>The card turns yellow while the recording is auto-paused.</figcaption></figure>
+<figure class="shot" style="width:330px"><img loading="lazy" src="assets/screenshots/tracks-dynamic-island-crop.png" alt="In the Dynamic Island: the Cachly pin and your moving time." width="330"><figcaption>In the Dynamic Island: the Cachly pin and your moving time.</figcaption></figure>
+<figure class="shot" style="width:330px"><img loading="lazy" src="assets/screenshots/tracks-dynamic-island-expanded-crop.png" alt="Touch and hold the Dynamic Island to expand it." width="330"><figcaption>Touch and hold the Dynamic Island to expand it.</figcaption></figure>
+<figure class="shot" style="width:330px"><img loading="lazy" src="assets/screenshots/tracks-live-activity-navigating-crop.png" alt="Recording while navigating with Proximity Alert on: one card shows both, with the cache name and the distance to it." width="330"><figcaption>Recording while navigating with Proximity Alert on: one card shows both, with the cache name and the distance to it.</figcaption></figure>
+<figure class="shot" style="width:330px"><img loading="lazy" src="assets/screenshots/tracks-dynamic-island-navigating-crop.png" alt="The same in the expanded Dynamic Island." width="330"><figcaption>The same in the expanded Dynamic Island.</figcaption></figure>
+</div>
+        <p>While a track is recording, Cachly shows a <strong>Live Activity</strong>, so you can check your progress without unlocking your iPhone or leaving another app.</p>
+        <ul>
+          <li><strong>Lock Screen</strong> &mdash; a card with a green <em>Recording</em> band (yellow <em>Auto-paused</em> when you are standing still) and three figures: <strong>Time</strong>, <strong>Distance</strong> and <strong>Elev. gain</strong>.</li>
+          <li><strong>Dynamic Island</strong> &mdash; the Cachly pin on the left and your moving time on the right. Touch and hold the island to expand it and see the status, time, distance and elevation gain together.</li>
+        </ul>
+        <p>The timer ticks on its own and freezes while the recording is auto-paused; distance and elevation refresh every few seconds. The Live Activity ends when you save or discard the recording.</p>
+        <p>If you are also <a href="map.html#proximity-live-activity">navigating to a cache with Proximity Alert on</a>, the same card gains a <em>Navigating to</em> row with the cache name and the distance to it, and a bell appears in the band &mdash; one Live Activity covers both.</p>
+        <div class="callout note">
+          <span class="callout-icon" aria-hidden="true">&#128241;</span>
+          <div class="callout-body">Live Activities need iOS&nbsp;16.2 or later and must be allowed for Cachly in <strong>iOS Settings &rsaquo; Apps &rsaquo; Cachly &rsaquo; Live Activities</strong>. The Dynamic Island is available on iPhone models that have one; on other iPhones the Live Activity appears on the Lock Screen only.</div>
+        </div>
+
+        <h2 id="interrupted">If Cachly Closes While Recording</h2>
+<div class="shots">
+<figure class="shot"><img loading="lazy" src="assets/screenshots/tracks-resumed-alert.jpg" alt="Track Recording Resumed: the track so far is back on the map and recording carries on." width="248"><figcaption>Track Recording Resumed: the track so far is back on the map and recording carries on.</figcaption></figure>
+</div>
+        <p>A recording is saved to your iPhone point by point as it happens, so it survives the app being closed, a crash, or iOS shutting Cachly down in the background. The next time you open Cachly you will see <strong>Track Recording Resumed</strong>: the track so far is back on the map and recording carries on from where you are now. The time Cachly was not running is treated as a pause, so it does not inflate your moving time.</p>
+
+        <h2 id="importing">Importing GPX Tracks</h2>
+<div class="shots">
+<figure class="shot"><img loading="lazy" src="assets/screenshots/tracks-import-menu.png" alt="Tap + on the Tracks screen and choose where the GPX file is." width="248"><figcaption>Tap + on the Tracks screen and choose where the GPX file is.</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="assets/screenshots/tracks-open-gpx-chooser.jpg" alt="Opening a GPX file in Cachly from another app: choose GPS Track." width="248"><figcaption>Opening a GPX file in Cachly from another app: choose GPS Track.</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="assets/screenshots/tracks-imported-alert.png" alt="After an import, Cachly offers to put the track on the map straight away." width="248"><figcaption>After an import, Cachly offers to put the track on the map straight away.</figcaption></figure>
+</div>
+        <p>There are two ways to bring a GPX track into Cachly.</p>
+        <p><strong>From the Tracks screen.</strong> Open <span class="ui-path">More &rsaquo; Tracks</span>, tap <strong>+</strong> and pick where the file is: <strong>Dropbox</strong>, <strong>Google Drive</strong> or <strong>Files/iCloud</strong> (<strong>Other</strong> explains how to send a file to Cachly from another app). Choose a <code>.gpx</code> file, or a <code>.zip</code> of GPX files to import them all in one go.</p>
+        <p><strong>From another app.</strong> Open a <code>.gpx</code> file in Cachly &mdash; tap it in the Files app, or use <strong>Share</strong> in Safari, Mail or another app and choose <strong>Cachly</strong>. When the file contains a track or route, Cachly asks where to use it; choose <strong>GPS Track</strong>. (The other choices import the file&rsquo;s caches into an <a href="import-export.html#gpx-import">offline list</a> or as <a href="counties-regions-delorme.html">county or DeLorme data</a>.)</p>
+        <p>After a single track is imported, Cachly asks whether to show it on the map now: <strong>Add to Map</strong> switches to the Live map and zooms to the track; <strong>Not Now</strong> just keeps it in the Tracks list. A file with several tracks imports them all and shows how many were added.</p>
+        <h3>What Is Read from the File</h3>
+        <ul>
+          <li>Every <strong>track</strong> (<code>&lt;trk&gt;</code>) and every <strong>route</strong> (<code>&lt;rte&gt;</code>) with at least two points becomes one track in Cachly. A track&rsquo;s segments are joined in order.</li>
+          <li>Each point keeps its position, <strong>elevation</strong> and <strong>time</strong>. With times in the file, Cachly works out elapsed time, moving time and speed just as it does for a recorded track; without them, those figures and the speed graph are left out.</li>
+          <li>The track&rsquo;s <strong>name</strong> comes from the file, falling back to the file name, and its description becomes the track&rsquo;s <strong>notes</strong>.</li>
+          <li><strong>Waypoints</strong> (<code>&lt;wpt&gt;</code>) in the file are kept with their names and descriptions and shown as pins whenever the track is on the map.</li>
+        </ul>
+        <div class="callout note">
+          <span class="callout-icon" aria-hidden="true">&#8505;</span>
+          <div class="callout-body">A GPX file with no track or route &mdash; a pocket query, for example, which holds only caches &mdash; cannot be imported as a track. Cachly says <em>No Track Found</em>; import that file into an offline list instead.</div>
+        </div>
+
+        <h2 id="tracks-screen">The Tracks Screen</h2>
+<div class="shots">
+<figure class="shot"><img loading="lazy" src="assets/screenshots/tracks-more-tab.png" alt="The Tracks row on the More tab opens the Tracks screen." width="248"><figcaption>The Tracks row on the More tab opens the Tracks screen.</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="assets/screenshots/tracks-list.png" alt="The Tracks screen: each track with a map preview, distance, moving time, elevation gain and date. On Map marks tracks shown on the map." width="248"><figcaption>The Tracks screen: each track with a map preview, distance, moving time, elevation gain and date. On Map marks tracks shown on the map.</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="assets/screenshots/tracks-sort-menu.png" alt="Sort by Date, Name, Elapsed Time, Moving Time or Distance." width="248"><figcaption>Sort by Date, Name, Elapsed Time, Moving Time or Distance.</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="assets/screenshots/tracks-row-menu.png" alt="A track&amp;rsquo;s ⋯ menu." width="248"><figcaption>A track&rsquo;s ⋯ menu.</figcaption></figure>
+</div>
+        <p><span class="ui-path">More &rsaquo; Tracks</span> lists every recorded and imported track. You can also get there from any map: long-press <strong>Record Track</strong> and choose <strong>View All Tracks</strong>.</p>
+        <p>Each row shows a small <strong>map preview</strong> of the track in its color, its <strong>name</strong>, a details line with the <strong>distance</strong>, the <strong>moving time</strong> (recorded tracks) and the <strong>elevation gain</strong>, and the <strong>date</strong>. A green <strong>On Map</strong> badge marks tracks that are currently shown on the map. Tap a row to open its <a href="#track-details">details</a>.</p>
+        <ul>
+          <li><strong>Search</strong> &mdash; the search field at the top matches track names and notes.</li>
+          <li><strong>Sort</strong> &mdash; by <strong>Date</strong>, <strong>Name</strong>, <strong>Elapsed Time</strong>, <strong>Moving Time</strong> or <strong>Distance</strong>. Choose the current option again to reverse the order; your choice is remembered.</li>
+          <li><strong>+</strong> &mdash; <a href="#importing">import a GPX file</a>.</li>
+          <li><strong>Swipe left</strong> on a row to delete the track.</li>
+        </ul>
+        <p>Each row&rsquo;s <strong>&hellip;</strong> button opens the track menu:</p>
+        <table>
+          <thead><tr><th>Item</th><th>What it does</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Add to Map</strong> / <strong>Remove from Map</strong></td><td>Shows the track on the map (and jumps there), or takes it off again.</td></tr>
+            <tr><td><strong>Edit</strong></td><td>Change the track&rsquo;s name and notes.</td></tr>
+            <tr><td><strong>Reverse Direction</strong></td><td>Swap the start and the end. A checkmark shows the track is reversed.</td></tr>
+            <tr><td><strong>Color</strong></td><td>Pick the line color.</td></tr>
+            <tr><td><strong>Tools</strong></td><td><strong>Trim</strong> the ends off a track or <strong>Split</strong> it in two.</td></tr>
+            <tr><td><strong>Delete</strong></td><td>Removes the track for good, after a confirmation. If it is on the map it is removed from there too.</td></tr>
+          </tbody>
+        </table>
+        <p>These are described under <a href="#editing">Editing a Track</a> and <a href="#trim-split">Trimming and Splitting</a>.</p>
+
+        <h2 id="on-the-map">Tracks on the Map</h2>
+<div class="shots">
+<figure class="shot"><img loading="lazy" src="assets/screenshots/tracks-map-arrows.jpg" alt="A track on the Live map. Zoomed in, white arrows show the direction of travel." width="248"><figcaption>A track on the Live map. Zoomed in, white arrows show the direction of travel.</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="assets/screenshots/tracks-map-callout.jpg" alt="Tap a track to select it and see its name, distance and moving time." width="248"><figcaption>Tap a track to select it and see its name, distance and moving time.</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="assets/screenshots/tracks-map-menu.jpg" alt="The callout&amp;rsquo;s ⋯ menu, with View Info at the top." width="248"><figcaption>The callout&rsquo;s ⋯ menu, with View Info at the top.</figcaption></figure>
+</div>
+        <p>A track that is <strong>on the map</strong> is drawn on every map that shows caches &mdash; the Live map, offline list maps and the Navigate screen &mdash; and stays there until you remove it, even after Cachly is closed and reopened. Put as many tracks on the map as you like; giving each its own <a href="#editing">color</a> keeps them apart.</p>
+        <ul>
+          <li>The <strong>line</strong> is drawn in the track&rsquo;s color with a darker outline so it stands out on any map, and it gets wider as you zoom in.</li>
+          <li>A <strong>green dot</strong> marks the start and a <strong>checkered dot</strong> marks the end.</li>
+          <li>Zoom in and white <strong>direction arrows</strong> appear along the line, pointing the way the track runs.</li>
+          <li>The track&rsquo;s <strong>waypoints</strong> are shown as pins in the track&rsquo;s color.</li>
+        </ul>
+        <p><strong>Tap a track</strong> on the map to select it: the line is highlighted and a callout shows the track&rsquo;s name, its distance and, for a recorded track, its moving time. Tap the callout&rsquo;s <strong>&hellip;</strong> button for <strong>View Info</strong> (opens the track details) followed by the same items as the Tracks screen menu &mdash; Remove from Map, Edit, Reverse Direction, Color, Tools and Delete. Tap anywhere else to deselect.</p>
+        <p><strong>To take tracks off the map</strong> without leaving it, long-press <strong>Record Track</strong> and open <strong>Remove Track</strong>: pick a track by name, or <strong>Remove All Tracks</strong> when there is more than one. Removing a track from the map never deletes it &mdash; it stays on the Tracks screen.</p>
+        <div class="callout note">
+          <span class="callout-icon" aria-hidden="true">&#8505;</span>
+          <div class="callout-body">Tracks are shown in Cachly on iPhone and iPad. They are not drawn in <a href="carplay.html">CarPlay</a> or on the <a href="apple-watch.html">Apple Watch</a> app. With <a href="map.html#locked-follow">Locked Follow Mode</a> on, adding a track to the map leaves the map on your position instead of zooming to the track.</div>
+        </div>
+
+        <h2 id="track-details">Track Details</h2>
+<div class="shots">
+<figure class="shot"><img loading="lazy" src="assets/screenshots/tracks-details.jpg" alt="Track details with the elevation graph. Drag along the graph and a marker follows on the map." width="248"><figcaption>Track details with the elevation graph. Drag along the graph and a marker follows on the map.</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="assets/screenshots/tracks-details-speed.jpg" alt="The speed graph, with the readout showing distance, speed and elapsed time at the marker." width="248"><figcaption>The speed graph, with the readout showing distance, speed and elapsed time at the marker.</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="assets/screenshots/tracks-details-stats.png" alt="Drag the panel up for every figure: times, speeds, elevation, points, waypoints, activity and notes." width="248"><figcaption>Drag the panel up for every figure: times, speeds, elevation, points, waypoints, activity and notes.</figcaption></figure>
+</div>
+        <p>Tap a track on the Tracks screen, or choose <strong>View Info</strong> from its callout on the map. The details screen shows the track by itself on a full map, with a panel of figures over the lower part. On iPhone the panel is a sheet you can drag from anywhere: down to a quarter of the screen to see more map, or all the way up to read everything. The map stays live behind it, and the track is refitted to the visible part of the map as the panel moves. On iPad the panel sits in a column on the left.</p>
+        <table>
+          <thead><tr><th>Row</th><th>Meaning</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Distance</strong></td><td>The length of the track.</td></tr>
+            <tr><td><strong>Elapsed Time</strong></td><td>From the first point to the last, stops included.</td></tr>
+            <tr><td><strong>Moving Time</strong></td><td>Elapsed time with the pauses taken out.</td></tr>
+            <tr><td><strong>Average Speed</strong></td><td>Distance divided by elapsed time.</td></tr>
+            <tr><td><strong>Moving Speed</strong></td><td>Distance divided by moving time.</td></tr>
+            <tr><td><strong>Max Speed</strong></td><td>The fastest you went.</td></tr>
+            <tr><td><strong>Elevation Gain</strong> / <strong>Elevation Loss</strong></td><td>Total climb and total descent.</td></tr>
+            <tr><td><strong>Altitude</strong></td><td>The lowest and highest points.</td></tr>
+            <tr><td><strong>Points</strong> / <strong>Waypoints</strong></td><td>How many track points and waypoints the track holds.</td></tr>
+            <tr><td><strong>Activity</strong></td><td>The activity type, for recordings saved to Apple Health.</td></tr>
+            <tr><td><strong>Recorded</strong> / <strong>Imported</strong></td><td>When the track was recorded, and for an imported track when it was imported.</td></tr>
+            <tr><td><strong>Notes</strong></td><td>Your notes, when the track has any.</td></tr>
+          </tbody>
+        </table>
+        <p>Time and speed rows appear for recorded tracks and for imported tracks whose file included times.</p>
+        <h3>Elevation and Speed Graphs</h3>
+        <p>Above the figures is a graph of the track against distance, drawn in the track&rsquo;s color. When the track has both kinds of data, an <strong>Elevation</strong> / <strong>Speed</strong> control switches between the two. The speed graph is smoothed so that GPS jitter does not turn it into a saw blade, which is why its peak sits a little below the Max Speed figure.</p>
+        <p><strong>Touch or drag along the graph</strong> to scrub through the track. A readout above the graph shows the distance, the elevation or speed, and the elapsed time at that point, and a marker on the map shows exactly where on the track it is &mdash; a quick way to answer &ldquo;where was that steep bit?&rdquo;.</p>
+        <h3>The Details Menu and Sharing</h3>
+        <p>The <strong>&hellip;</strong> button in the top bar opens <strong>Center on Track</strong> (moves the map back to the whole track), <strong>Add to Map</strong> / <strong>Remove from Map</strong>, <strong>Edit</strong>, <strong>Reverse Direction</strong>, <strong>Color</strong>, <strong>Tools</strong> and <strong>Delete</strong>. The <strong>Share</strong> button beside it <a href="#exporting">exports the track as a GPX file</a>. The details map keeps its own <strong>Layers</strong> and <strong>location</strong> buttons, so you can look at the track on any map type.</p>
+
+        <h2 id="editing">Editing a Track</h2>
+<div class="shots">
+<figure class="shot"><img loading="lazy" src="assets/screenshots/tracks-edit.png" alt="Edit Track: the name and notes." width="248"><figcaption>Edit Track: the name and notes.</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="assets/screenshots/tracks-color-menu.png" alt="Color: six presets, or Custom for any color." width="248"><figcaption>Color: six presets, or Custom for any color.</figcaption></figure>
+</div>
+        <ul>
+          <li><strong>Edit</strong> opens the <strong>Edit Track</strong> screen with the track&rsquo;s <strong>Name</strong> and <strong>Notes</strong>. Tap <strong>Save</strong> when you are done.</li>
+          <li><strong>Reverse Direction</strong> swaps the start and end of the track: the direction arrows, the start and end dots and the graph all flip, and Elevation Gain and Elevation Loss trade places. Choose it again to turn the track back. Handy for a trail you want to follow the other way.</li>
+          <li><strong>Color</strong> offers <strong>Blue</strong>, <strong>Orange</strong>, <strong>Purple</strong>, <strong>Yellow</strong>, <strong>Red</strong> and <strong>Green</strong>, or <strong>Custom&hellip;</strong> for any color you like from the iOS color picker. New tracks are given one of the six colors automatically.</li>
+        </ul>
+
+        <h2 id="trim-split">Trimming and Splitting</h2>
+<div class="shots">
+<figure class="shot"><img loading="lazy" src="assets/screenshots/tracks-trim.jpg" alt="Trim: drag the handles inward; the part being cut off turns grey on the bar and on the map." width="248"><figcaption>Trim: drag the handles inward; the part being cut off turns grey on the bar and on the map.</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="assets/screenshots/tracks-trim-save.jpg" alt="Save offers Trim Track or Save as New Track." width="248"><figcaption>Save offers Trim Track or Save as New Track.</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="assets/screenshots/tracks-split.jpg" alt="Split: drag the marker to where the track should be divided." width="248"><figcaption>Split: drag the marker to where the track should be divided.</figcaption></figure>
+</div>
+        <p>Both tools are under <strong>Tools</strong> in a track&rsquo;s menu, and both open the track details with an editing bar in place of the graph.</p>
+        <h3>Trim</h3>
+        <p>Trim cuts unwanted parts off the <strong>start and end</strong> of a track &mdash; the drive to the trailhead you forgot to stop recording, or the first minutes while the GPS settled.</p>
+        <ol>
+          <li>Choose <strong>Tools &rsaquo; Trim</strong>. The bar shows the whole track with a handle at each end.</li>
+          <li>Drag the handles inward. The map moves to the part you are adjusting so you can place the cut precisely; the part being cut off turns <strong>grey</strong>, on the bar and on the map, while the part you keep stays in the track&rsquo;s color. The rows below show the Distance, Elapsed Time and Points of what is left.</li>
+          <li>Tap <strong>Save</strong> and choose <strong>Trim Track</strong> to replace the original, or <strong>Save as New Track</strong> to keep the original and add a trimmed copy.</li>
+        </ol>
+        <h3>Split</h3>
+        <p>Split divides one track into two &mdash; the walk out and the walk back, or two days of a trip recorded as one.</p>
+        <ol>
+          <li>Choose <strong>Tools &rsaquo; Split</strong>. A single marker starts in the middle of the bar.</li>
+          <li>Drag the marker to where the track should be divided. The bar shows the two parts in different colors, a marker on the map shows where the cut falls, and the rows below show the size of the <strong>First Part</strong> and <strong>Second Part</strong>.</li>
+          <li>Tap <strong>Save</strong> and choose <strong>Split Track</strong> to replace the original with the two parts, or <strong>Save as New Tracks</strong> to keep the original as well.</li>
+        </ol>
+        <p>The new tracks are named after the original with <em>(Part&nbsp;1)</em> and <em>(Part&nbsp;2)</em> added, and each waypoint goes to the part it is nearer to. A trimmed track keeps all of its waypoints and notes. <strong>Cancel</strong> leaves the track untouched.</p>
+
+        <h2 id="track-waypoints">Track Waypoints</h2>
+<div class="shots">
+<figure class="shot"><img loading="lazy" src="assets/screenshots/tracks-waypoint-callout.jpg" alt="Tap a waypoint pin to see its name and description." width="248"><figcaption>Tap a waypoint pin to see its name and description.</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="assets/screenshots/tracks-waypoint-menu.jpg" alt="The waypoint&amp;rsquo;s ⋯ menu." width="248"><figcaption>The waypoint&rsquo;s ⋯ menu.</figcaption></figure>
+</div>
+        <p>Waypoints &mdash; whether added <a href="#waypoints-while-recording">while recording</a> or read from an <a href="#importing">imported GPX file</a> &mdash; are shown as pins while their track is on the map. Tap a pin to see its name and description, then tap <strong>&hellip;</strong> for:</p>
+        <ul>
+          <li><strong>Save Location</strong> &mdash; add it to your <a href="map.html#saved-locations">Saved Locations</a>.</li>
+          <li><strong>Navigate to Location</strong> &mdash; open the Navigate screen with the waypoint as the target.</li>
+          <li><strong>Copy Coordinates</strong>.</li>
+          <li><strong>Edit Waypoint</strong> &mdash; change its name and description.</li>
+          <li><strong>Delete Waypoint</strong> &mdash; removes it from the track straight away.</li>
+        </ul>
+        <p>While you are navigating to a cache, the menu also offers to add the waypoint to that cache as one of its <a href="waypoints.html">waypoints</a>.</p>
+
+        <h2 id="exporting">Exporting and Sharing</h2>
+        <p>Tap <strong>Share</strong> on the track details screen to export the track as a <strong>GPX file</strong> and send it anywhere the iOS share sheet reaches &mdash; AirDrop, Files, Mail, Messages, or straight into another mapping app. The file holds the track&rsquo;s name, notes, every point with its elevation and time, and all of its waypoints, so it can be imported into Cachly on another device or into any app or GPS unit that reads GPX.</p>
+        <p>A <a href="#editing">reversed</a> track is exported in its reversed order, without point times. Trimmed and split tracks export exactly what they now contain.</p>
+
+        <h2 id="apple-health">Saving to Apple Health</h2>
+<div class="shots">
+<figure class="shot"><img loading="lazy" src="assets/screenshots/tracks-health-access.png" alt="iOS asks which Health data Cachly may read and write the first time you turn on Save Health Data." width="248"><figcaption>iOS asks which Health data Cachly may read and write the first time you turn on Save Health Data.</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="assets/screenshots/tracks-activity-type.png" alt="Choosing the activity type for the workout saved to Apple Health." width="248"><figcaption>Choosing the activity type for the workout saved to Apple Health.</figcaption></figure>
+</div>
+        <p>Cachly can save each recorded track to the <strong>Health</strong> app as a workout. Turn on <strong>Save Health Data</strong> under <a href="#settings">Tracks settings</a> and allow access when iOS asks. From then on the <a href="#saving">Save Activity</a> screen shows an <strong>Activity Type</strong>, and saving a recording also writes an outdoor <strong>walking</strong>, <strong>running</strong>, <strong>hiking</strong> or <strong>cycling</strong> workout with its start and end time, distance, elevation climbed and the route on a map. Auto-pauses are recorded as pauses, so the workout&rsquo;s duration is your moving time.</p>
+        <p>Imported tracks are not sent to Health, and a discarded recording writes nothing. Save Health Data is off by default and is not offered on devices without the Health app.</p>
+
+        <h2 id="settings">Tracks Settings</h2>
+<div class="shots">
+<figure class="shot" style="width:300px"><img loading="lazy" src="assets/screenshots/settings-tracks-crop.png" alt="Settings &amp;rsaquo; Cachly Pro &amp;rsaquo; Tracks." width="300"><figcaption>Settings &rsaquo; Cachly Pro &rsaquo; Tracks.</figcaption></figure>
+</div>
+        <p>The Tracks options are under <span class="ui-path">More &rsaquo; Settings &rsaquo; <a href="settings.html#cachly-pro">Cachly Pro</a></span>, in the <strong>Tracks</strong> section:</p>
+        <table>
+          <thead><tr><th>Setting</th><th>Default</th><th>What it does</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Show in Map Toolbar</strong></td><td>On</td><td>Shows the Record Track button in the tool stack of every map. Turn it off if you only use imported tracks and want a shorter tool stack; the Tracks screen stays on the More tab.</td></tr>
+            <tr><td><strong>Auto-Pause</strong></td><td>On</td><td>Stops the track&rsquo;s time while you stand still. Turn it off to count the whole time. See <a href="#auto-pause">Auto-Pause</a>.</td></tr>
+            <tr><td><strong>Save Health Data</strong></td><td>Off</td><td>Saves recorded tracks to Apple Health as workouts. See <a href="#apple-health">Saving to Apple Health</a>.</td></tr>
+          </tbody>
+        </table>
+        <p>Distances, speeds and elevations follow the <strong>units</strong> you chose under <a href="settings.html#general">Settings &rsaquo; General</a>.</p>
+
+        <h2 id="accuracy">Distance and Elevation Accuracy</h2>
+        <p>A phone&rsquo;s GPS wanders by a few meters even when you are standing still, and a naive recorder adds all of that wandering to your distance and climb. Cachly filters it out while recording:</p>
+        <ul>
+          <li><strong>Poor fixes are ignored</strong> &mdash; a location the GPS itself rates as very inaccurate is not added to the track, and neither is a sudden jump that would mean an impossible speed.</li>
+          <li><strong>Standing still adds nothing</strong> &mdash; a new point is only recorded once you have really moved a few meters, so a long search at ground zero does not draw a scribble or add distance.</li>
+          <li><strong>Elevation uses the barometer</strong> &mdash; on iPhones with a barometric altimeter, climbs and descents are measured from air pressure, which is far steadier than GPS altitude. The first recording asks for <strong>Motion &amp; Fitness</strong> access for this; if you decline, GPS altitude is used instead.</li>
+          <li><strong>Elevation gain ignores small wobbles</strong> &mdash; tiny ups and downs that are just sensor noise are not counted as climbing.</li>
+        </ul>
+        <p>For imported tracks the figures come from the points in the file, with the same smoothing applied to elevation gain and moving time.</p>
+        <div class="callout tip">
+          <span class="callout-icon" aria-hidden="true">&#128267;</span>
+          <div class="callout-body">Recording uses the GPS continuously, so a full day on the trail takes more battery than caching alone. Pair it with <a href="offline-maps.html">Pro Offline Maps</a> and an <a href="lists.html">offline list</a> and you can leave mobile data off to make the battery last longer.</div>
+        </div>
+
+        <nav class="page-nav" id="page-nav"></nav>
+        <div class="feedback-box">
+          <div class="feedback-text"><strong>Spotted a problem, or have an idea?</strong> Bug reports and feature requests are tracked on GitHub.</div>
+          <div class="feedback-actions">
+            <a class="btn-feedback" href="https://github.com/cachly/issues-tracker/issues/new?labels=bug" target="_blank" rel="noopener">Report a Bug</a>
+            <a class="btn-feedback" href="https://github.com/cachly/issues-tracker/issues/new?labels=enhancement" target="_blank" rel="noopener">Request a Feature</a>
+            <a class="feedback-browse" href="https://github.com/cachly/issues-tracker/issues" target="_blank" rel="noopener">Browse existing issues &rarr;</a>
+          </div>
+        </div>
+        <footer class="doc-footer">Cachly User Guide. Cachly is a product of Zed Said Studio. Geocaching is a trademark of Groundspeak, Inc.</footer>
+      </article>
+    </main>
+    <aside class="doc-toc" id="toc"></aside>
+  </div>
+  <div class="search-overlay" id="search-overlay">
+    <div class="search-box">
+      <div class="search-input-row"><svg class="search-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg><input id="search-input" type="text" placeholder="Search the documentation&hellip;" autocomplete="off" spellcheck="false" aria-label="Search"></div>
+      <div class="search-results" id="search-results"></div>
+      <div class="search-foot"><span><kbd>&uarr;</kbd> <kbd>&darr;</kbd> to navigate</span><span><kbd>&crarr;</kbd> to open</span><span><kbd>esc</kbd> to close</span></div>
+    </div>
+  </div>
+  <script src="assets/docs.js?v=11"></script>
+</body>
+</html>

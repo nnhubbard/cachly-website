@@ -1,6 +1,6 @@
 {
  "version": 1,
- "hash": "ff8905d89b",
+ "hash": "e1fd5c223c",
  "articles": [
   {
    "id": "getting-started",
@@ -43,6 +43,13 @@
    "section": "Cachly Pro",
    "url": "osm-poi.html",
    "lead": "Find parking, trailheads, restrooms, viewpoints — any OpenStreetMap point of interest — right on Cachly’s map with a q: query, online or offline."
+  },
+  {
+   "id": "tracks",
+   "title": "Tracks",
+   "section": "Cachly Pro",
+   "url": "tracks.html",
+   "lead": "Record where you go and import GPX tracks, then see them on any map with their distance, time, speed and elevation. New in Cachly 8.3."
   },
   {
    "id": "map",
