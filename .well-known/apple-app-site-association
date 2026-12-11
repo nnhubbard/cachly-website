@@ -69,6 +69,13 @@
               "ll": "?*"
             },
             "comment": "Homepage with ?ll= alias of coordinates in Cachly"
+          },
+          {
+            "/": "/",
+            "?": {
+              "mapstyle": "?*"
+            },
+            "comment": "Homepage with ?mapstyle= asks to add that custom map style of the Pro offline maps in Cachly"
           }
         ]
       }
