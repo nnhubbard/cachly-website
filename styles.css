@@ -945,6 +945,20 @@ ul {
     height: auto;
 }
 
+/* ===== Tracks Section (reuses the Apple Watch section layout) ===== */
+.tracks {
+    background: var(--white);
+}
+
+.tracks .watch-text .section-label {
+    margin-right: 10px;
+}
+
+.tracks .watch-screenshot {
+    max-width: 300px;
+    filter: drop-shadow(0 14px 26px rgba(0, 0, 0, 0.20));
+}
+
 /* ===== Cachly Intelligence Section ===== */
 .intelligence {
     padding: 120px 0;
@@ -1165,6 +1179,16 @@ ul {
     transform: none;
 }
 
+.pro-feature-card.pro-feature-wide {
+    grid-column: 1 / -1;
+}
+
+.pro-feature-card.pro-feature-wide p {
+    max-width: 560px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
 .pro-feature-icon {
     width: 64px;
     height: 64px;
@@ -1223,6 +1247,15 @@ ul {
     justify-content: center;
     gap: 30px;
     flex-wrap: wrap;
+}
+
+.pro-coming-soon .learn-more-link {
+    color: var(--white);
+    margin-top: 28px;
+}
+
+.pro-coming-soon .learn-more-link:hover {
+    color: var(--cachly-green-pale);
 }
 
 .coming-soon-item {

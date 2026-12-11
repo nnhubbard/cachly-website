@@ -37,9 +37,9 @@
           "@id": "https://www.cachly.com/#app",
           "name": "Cachly",
           "alternateName": "Cachly - Geocaching",
-          "description": "Cachly is a paid iOS geocaching app ($4.99) with an optional Pro subscription that adds offline vector maps of the entire world, CarPlay, Cachly Intelligence, Multi-User Logging, live cache loading, and challenge tracking. It is an authorized Geocaching API partner app for iPhone, iPad, and Apple Watch.",
+          "description": "Cachly is a paid iOS geocaching app ($4.99) with an optional Pro subscription that adds offline vector maps of the entire world, CarPlay, Cachly Intelligence, Multi-User Logging, Tracks (GPS track recording and GPX track import), live cache loading, and challenge tracking. It is an authorized Geocaching API partner app for iPhone, iPad, and Apple Watch.",
           "operatingSystem": "iOS",
-          "softwareVersion": "8.2.6",
+          "softwareVersion": "8.3",
           "applicationCategory": "TravelApplication",
           "url": "https://www.cachly.com/",
           "installUrl": "https://apps.apple.com/app/cachly/id645384141",
@@ -58,7 +58,7 @@
               "name": "Cachly Pro (yearly subscription)",
               "price": "14.99",
               "priceCurrency": "USD",
-              "description": "Optional Pro subscription: offline vector maps, CarPlay, live cache loading, county and DeLorme challenge tracking. 7-day free trial. Also available monthly at $1.99."
+              "description": "Optional Pro subscription: offline vector maps, CarPlay, GPS track recording, live cache loading, county and DeLorme challenge tracking. 7-day free trial. Also available monthly at $1.99."
             }
           ],
           "aggregateRating": {
@@ -155,7 +155,7 @@
                         <span class="stat-label">User Ratings</span>
                     </div>
                     <div class="stat">
-                        <span class="stat-number" id="statVersion">8.2.6</span>
+                        <span class="stat-number" id="statVersion">8.3</span>
                         <span class="stat-label">Current Version</span>
                     </div>
                 </div>
@@ -239,6 +239,19 @@
                     </div>
                     <h3>Multi-User Logging</h3>
                     <p>Log one find for your whole group at once, posted to each geocaching.com account with its own templates and auto-visit trackables.</p>
+                </div>
+                <!-- Tracks -->
+                <div class="feature-card">
+                    <span class="pro-tag">Pro</span>
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="6" cy="19" r="3"></circle>
+                            <path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15"></path>
+                            <circle cx="18" cy="5" r="3"></circle>
+                        </svg>
+                    </div>
+                    <h3>Tracks</h3>
+                    <p>Record a GPS track of your caching trip and import GPX tracks, with elevation and speed graphs and a Live Activity on the Lock Screen.</p>
                 </div>
                 <!-- Counties & Regions -->
                 <div class="feature-card">
@@ -608,6 +621,7 @@
                         <li>DeLorme Grid (US)</li>
                         <li>Cachly Intelligence</li>
                         <li>Multi-User Logging</li>
+                        <li>Tracks: GPS track recording &amp; GPX import</li>
                         <li>Full CarPlay support</li>
                         <li>Voice-activated logging</li>
                         <li>7-day free trial</li>
@@ -624,6 +638,22 @@
                         <li>CarPlay voice summaries</li>
                         <li>On-device Apple Intelligence</li>
                         <li>Claude, ChatGPT, Gemini or Mistral with your key</li>
+                    </ul>
+                </div>
+                <div class="modal-section">
+                    <h3>Tracks (Pro)</h3>
+                    <ul class="feature-list">
+                        <li>Record a GPS track on any map</li>
+                        <li>Auto-Pause while standing still</li>
+                        <li>Live Activity: Dynamic Island &amp; Lock Screen</li>
+                        <li>Add waypoints while recording</li>
+                        <li>Import GPX tracks &amp; routes</li>
+                        <li>Elevation &amp; speed graphs</li>
+                        <li>Elapsed &amp; moving time, speed, elevation gain</li>
+                        <li>Trim, split &amp; reverse tracks</li>
+                        <li>Track colors, notes &amp; direction arrows</li>
+                        <li>Export tracks as GPX</li>
+                        <li>Save to Apple Health</li>
                     </ul>
                 </div>
                 <div class="modal-section">
@@ -847,6 +877,16 @@
                                 </div>
                             </div>
                         </div>
+                        <!-- Slide 8: Tracks -->
+                        <div class="carousel-slide">
+                            <div class="slide-content">
+                                <img src="images/screenshots/tracks-details.webp" alt="Cachly track details with a recorded GPS track on the map, an elevation graph, distance, elapsed time and moving time" class="carousel-screenshot" loading="lazy" decoding="async" width="900" height="1880">
+                                <div class="slide-caption">
+                                    <h3>Tracks</h3>
+                                    <p>Record where you go or import a GPX track, then see it on the map with elevation and speed graphs, distance and moving time. New in Cachly 8.3, a Cachly Pro feature.</p>
+                                </div>
+                            </div>
+                        </div>
                     </div>
                 </div>
                 <!-- Carousel Indicators -->
@@ -858,10 +898,80 @@
                     <button class="indicator" data-slide="4" aria-label="Go to slide 5"></button>
                     <button class="indicator" data-slide="5" aria-label="Go to slide 6"></button>
                     <button class="indicator" data-slide="6" aria-label="Go to slide 7"></button>
+                    <button class="indicator" data-slide="7" aria-label="Go to slide 8"></button>
                 </div>
                 <!-- Progress Bar -->
                 <div class="carousel-progress">
                     <div class="carousel-progress-bar" id="carouselProgress"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tracks Section -->
+    <section class="watch tracks" id="tracks">
+        <div class="container">
+            <div class="watch-content">
+                <div class="watch-visual">
+                    <img src="images/screenshots/tracks-recording.webp" alt="Cachly recording a GPS track on an offline map, with a card showing time, distance and elevation gain" class="watch-screenshot" loading="lazy" decoding="async" width="900" height="1880">
+                </div>
+                <div class="watch-text">
+                    <span class="section-label">New in 8.3</span>
+                    <span class="section-label">Pro Feature</span>
+                    <h2>Record Your <span class="highlight">Adventures</span></h2>
+                    <p>Tracks records where you go while you cache and imports GPX tracks from other apps and GPS units, then shows each one on the map with its distance, time, speed and elevation.</p>
+                    <div class="watch-features">
+                        <div class="watch-feature">
+                            <div class="watch-feature-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <polygon points="10 8 16 12 10 16 10 8"></polygon>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>Track Recording</h4>
+                                <p>Record on any map, with Auto-Pause while you search and waypoints along the way</p>
+                            </div>
+                        </div>
+                        <div class="watch-feature">
+                            <div class="watch-feature-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="5" y="2" width="14" height="20" rx="3" ry="3"></rect>
+                                    <rect x="9" y="5" width="6" height="2.5" rx="1.25" ry="1.25"></rect>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>Live Activity</h4>
+                                <p>Time, distance and elevation gain in the Dynamic Island and on the Lock Screen</p>
+                            </div>
+                        </div>
+                        <div class="watch-feature">
+                            <div class="watch-feature-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polyline points="3 17 8 9 12 14 16 6 21 17"></polyline>
+                                    <line x1="3" y1="21" x2="21" y2="21"></line>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>Elevation &amp; Speed Graphs</h4>
+                                <p>Slide along the graph to find any point of a track on the map</p>
+                            </div>
+                        </div>
+                        <div class="watch-feature">
+                            <div class="watch-feature-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                    <polyline points="7 10 12 15 17 10"></polyline>
+                                    <line x1="12" y1="15" x2="12" y2="3"></line>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>GPX Import &amp; Export</h4>
+                                <p>Follow a downloaded trail, share your own tracks, or save them to Apple Health</p>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="/features/tracks/" class="learn-more-link">Learn more about Tracks <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
                 </div>
             </div>
         </div>
@@ -1011,6 +1121,18 @@
             </div>
             <div class="pro-features-showcase">
                 <!-- Pro Feature Cards -->
+                <div class="pro-feature-card pro-feature-wide">
+                    <div class="pro-feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="6" cy="19" r="3"></circle>
+                            <path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15"></path>
+                            <circle cx="18" cy="5" r="3"></circle>
+                        </svg>
+                    </div>
+                    <h3>Tracks</h3>
+                    <p>Record a GPS track of your caching trip and import GPX tracks, with a Live Activity and elevation and speed graphs. New in 8.3.</p>
+                    <a href="/features/tracks/" class="learn-more-link">Learn more</a>
+                </div>
                 <div class="pro-feature-card">
                     <div class="pro-feature-icon">
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -1103,13 +1225,21 @@
                     <p>Search OpenStreetMap points of interest directly on the map.</p>
                 </div>
             </div>
-            <!-- Coming Soon -->
+            <!-- New in the current version -->
             <div class="pro-coming-soon">
-                <h4>Coming Soon</h4>
+                <h4>New in Cachly 8.3</h4>
                 <div class="coming-soon-items">
                     <div class="coming-soon-item">
                         <span class="version-badge">8.3</span>
-                        <span>Track Recording & HealthKit</span>
+                        <span>Tracks</span>
+                    </div>
+                    <div class="coming-soon-item">
+                        <span class="version-badge">8.3</span>
+                        <span>Live Activities</span>
+                    </div>
+                    <div class="coming-soon-item">
+                        <span class="version-badge">8.3</span>
+                        <span>Locked Follow Mode</span>
                     </div>
                 </div>
                 <a href="/whats-new/" class="learn-more-link">See what's new in Cachly <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
@@ -1214,6 +1344,7 @@
                             <li><a href="/features/carplay/">CarPlay</a></li>
                             <li><a href="/features/apple-watch/">Apple Watch</a></li>
                             <li><a href="/features/intelligence/">Cachly Intelligence</a></li>
+                            <li><a href="/features/tracks/">Tracks</a></li>
                             <li><a href="/compare/">vs. Official App</a></li>
                         </ul>
                     </div>
