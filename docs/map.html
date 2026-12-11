@@ -114,8 +114,8 @@
         <p>From the same panel you can download Pro Offline Maps or add custom tile URLs. When an offline map is active, the map-options icon shows a <strong>diagonal line</strong> across it. Defaults and per-service API keys are set in <a href="settings.html#map-options">Settings &rsaquo; Map Options &amp; Navigation</a>.</p>
 
         <h2 id="map-controls">On-Map Controls</h2>
-        <p>A tool stack sits along the right edge of the live map &mdash; top to bottom: <strong>Reload Geocaches</strong>, <strong>Proximity Alert</strong>, <strong>map options</strong> and <strong>Current Location</strong> &mdash; plus a <strong>compass / re-center</strong> control that appears when the map is rotated (tap it to snap back to north). A <strong>filter</strong> icon toggles the <a href="search.html#advanced-search">live-search filters</a>; it fills solid black when a filter is active (outline when off), and &ldquo;Filtering On&rdquo; appears at the top of the map as a reminder.</p>
-        <p><strong>Auto Load Map</strong> <span class="pro-badge">PRO</span> &mdash; long-press the Reload icon (or enable it in <a href="settings.html">Settings &rsaquo; Cachly Pro</a>) and caches load automatically as you pan, no tapping Reload. It needs a sufficient zoom level (the button dims when you&rsquo;re zoomed too far out).</p>
+        <p>A tool stack sits along the right edge of the live map &mdash; top to bottom: <strong>Reload Geocaches</strong>, <strong>Record Track</strong> <span class="pro-badge">PRO</span>, <strong>Proximity Alert</strong>, <strong>map options</strong> and <strong>Current Location</strong> &mdash; plus a <strong>compass / re-center</strong> control that appears when the map is rotated (tap it to snap back to north). A <strong>filter</strong> icon toggles the <a href="search.html#advanced-search">live-search filters</a>; it fills solid black when a filter is active (outline when off), and &ldquo;Filtering On&rdquo; appears at the top of the map as a reminder.</p>
+        <p><strong>Auto Load Map</strong> <span class="pro-badge">PRO</span> &mdash; long-press the Reload icon (or enable it in <a href="settings.html">Settings &rsaquo; Cachly Pro</a>) and caches load automatically as you pan, no tapping Reload. It needs a sufficient zoom level: when you&rsquo;re zoomed too far out the button dims and a <em>Zoom in to load</em> message appears at the top left of the map. The long press works at any zoom level.</p>
         <p>The stack&rsquo;s buttons and their states:</p>
         <table>
           <thead><tr><th>Icon</th><th>What it does</th></tr></thead>
@@ -124,10 +124,16 @@
                 <td><strong>Reload Geocaches</strong> &mdash; loads caches around the map center, within the search radius set in the <a href="search.html#advanced-search">live-search filters</a> (100&nbsp;mi by default).</td></tr>
             <tr><td class="stack-icons"><img loading="lazy" src="assets/map-stack/reload-more.png" alt="Reload button with more-caches dot" width="44" height="44"></td>
                 <td><strong>Load more</strong> &mdash; the dot appears once an area has loaded; tap again to load more caches.</td></tr>
-            <tr><td class="stack-icons"><img loading="lazy" src="assets/map-stack/autoload-play.png" alt="Auto Load play button" width="44" height="44"></td>
-                <td><strong><a href="auto-load.html">Auto Load</a></strong> <span class="pro-badge">PRO</span> &mdash; Reload becomes a red play button while Auto Load is running; caches load automatically as you pan.</td></tr>
+            <tr><td class="stack-icons"><img loading="lazy" src="assets/map-stack/autoload-on.png" alt="Reload button while Auto Load is on" width="44" height="44"></td>
+                <td><strong><a href="auto-load.html">Auto Load</a></strong> <span class="pro-badge">PRO</span> &mdash; Reload becomes a red <strong>A</strong> inside a circling arrow while Auto Load is on; caches load automatically as you pan.</td></tr>
+            <tr><td class="stack-icons"><img loading="lazy" src="assets/map-stack/autoload-dimmed.png" alt="Auto Load button dimmed while the map is zoomed out" width="44" height="44"></td>
+                <td><strong>Auto Load (zoomed out)</strong> &mdash; dimmed while the map is zoomed out too far to load. Zoom in and loading starts again.</td></tr>
             <tr><td class="stack-icons"><img loading="lazy" src="assets/map-stack/autoload-clear.png" alt="Clear loaded geocaches button" width="44" height="44"></td>
                 <td><strong>Clear loaded caches</strong> &mdash; removes the loaded caches. Appears at the top of the stack while Auto Load runs, and also when <strong>Clear Map On Refresh</strong> is turned off in <span class="ui-path">Settings &rsaquo; Map Options &amp; Navigation</span> (caches then stay on the map until you clear them).</td></tr>
+            <tr><td class="stack-icons"><img loading="lazy" src="assets/map-stack/record-track.png" alt="Record Track button" width="44" height="44"></td>
+                <td><strong><a href="tracks.html#recording">Record Track</a></strong> <span class="pro-badge">PRO</span> &mdash; opens the recording card to record a GPS track of your trip. Long-press for the Tracks menu: add a waypoint, take tracks off the map, or open the Tracks screen. Hide this button with <strong>Show in Map Toolbar</strong> in the <a href="tracks.html#settings">Tracks settings</a>.</td></tr>
+            <tr><td class="stack-icons"><img loading="lazy" src="assets/map-stack/record-track-recording.png" alt="Record Track button while recording" width="44" height="44"></td>
+                <td><strong>Record Track (recording)</strong> &mdash; the icon turns red while a track is being recorded.</td></tr>
             <tr><td class="stack-icons"><img loading="lazy" src="assets/map-stack/proximity.png" alt="Proximity Alert button" width="44" height="44"></td>
                 <td><strong><a href="settings.html#proximity">Proximity Alert</a></strong> &mdash; alerts you when you get close to a cache. Don&rsquo;t use proximity alerts? Hide this button with <strong>Show in Map Toolbar</strong> in the Proximity Alert settings.</td></tr>
             <tr><td class="stack-icons"><img loading="lazy" src="assets/map-stack/proximity-active.png" alt="Proximity Alert button, active" width="44" height="44"></td>
@@ -142,6 +148,8 @@
                 <td><strong>Follow</strong> &mdash; filled while the map follows your position as you move.</td></tr>
             <tr><td class="stack-icons"><img loading="lazy" src="assets/map-stack/location-heading.png" alt="Current Location button in follow heading mode" width="44" height="44"></td>
                 <td><strong>Follow heading</strong> &mdash; the map also rotates to match the direction you&rsquo;re facing.</td></tr>
+            <tr><td class="stack-icons"><img loading="lazy" src="assets/map-stack/location-locked.png" alt="Current Location button with follow mode locked" width="44" height="44"></td>
+                <td><strong>Locked</strong> &mdash; a padlock replaces the arrow while <a href="#locked-follow">follow mode is locked</a>. Long-press to unlock.</td></tr>
             <tr><td class="stack-icons"><img loading="lazy" src="assets/map-stack/target.png" alt="Navigation Target button" width="44" height="44"></td>
                 <td><strong>Navigation Target</strong> &mdash; on the <a href="#compass">navigation map</a> only; fits you and the target on screen.</td></tr>
             <tr><td class="stack-icons"><img loading="lazy" src="assets/map-stack/target-location.png" alt="Navigation Target button, centered on target" width="44" height="44"></td>
@@ -168,8 +176,33 @@
           <li><strong>No Follow</strong> &mdash; the map stays where you put it.</li>
           <li><strong>Follow</strong> &mdash; the map tracks your location; panning disengages it.</li>
           <li><strong>Follow With Heading</strong> &mdash; follows <em>and</em> rotates the map to match the direction you&rsquo;re facing.</li>
-          <li><strong>Lock Follow</strong> &mdash; long-press to lock follow on and prevent accidental map moves.</li>
         </ul>
+        <p>Long-press the button to <a href="#locked-follow">lock the follow mode</a> you are in.</p>
+
+        <h2 id="locked-follow">Locked Follow Mode</h2>
+<div class="shots">
+<figure class="shot"><img loading="lazy" src="assets/screenshots/map-locked-follow-hud.jpg" alt="Long-press Current Location while following: Tracking Mode Lock On." width="248"><figcaption>Long-press Current Location while following: Tracking Mode Lock On.</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="assets/screenshots/map-locked-follow.jpg" alt="The padlock shows the follow mode is locked on every map." width="248"><figcaption>The padlock shows the follow mode is locked on every map.</figcaption></figure>
+</div>
+        <p>Follow and Follow With Heading normally switch off as soon as you pan the map. <strong>Locking</strong> the follow mode keeps it on, which is what you want with the phone on a bike mount or the dashboard, or in your hand on the trail.</p>
+        <ol>
+          <li>Tap <strong>Current Location</strong> until the map is in <strong>Follow</strong> or <strong>Follow With Heading</strong>.</li>
+          <li><strong>Long-press</strong> the button. <em>Tracking Mode Lock On</em> appears and the button changes to a <strong>padlock</strong>.</li>
+        </ol>
+        <p>While the lock is on:</p>
+        <ul>
+          <li><strong>Every map keeps the locked mode</strong> &mdash; the Live map, offline list maps and the Navigate screen all follow you the same way, so you don&rsquo;t have to set it again on each one.</li>
+          <li><strong>You can still look around.</strong> Pan or zoom to check what&rsquo;s ahead, and the map returns to your position by itself about three seconds after you let go.</li>
+          <li><strong>The map isn&rsquo;t pulled away from you</strong> &mdash; loading caches or <a href="tracks.html#on-the-map">adding a track to the map</a> leaves the view on your position instead of zooming out to fit everything.</li>
+          <li>A tap on the padlock does nothing, so the mode can&rsquo;t be changed by accident.</li>
+        </ul>
+        <p>Long-press the padlock to unlock (<em>Tracking Mode Lock Off</em>); the button goes back to cycling through the follow modes.</p>
+
+        <h2 id="tracks">Tracks</h2>
+<div class="shots">
+<figure class="shot"><img loading="lazy" src="assets/screenshots/tracks-map-arrows.jpg" alt="A track on the Live map, with its waypoints and direction arrows." width="248"><figcaption>A track on the Live map, with its waypoints and direction arrows.</figcaption></figure>
+</div>
+        <p>With <a href="cachly-pro.html">Cachly Pro</a> <span class="pro-badge">PRO</span> you can record a GPS track of where you go and import tracks from GPX files. Tracks are drawn on every map as a colored line with direction arrows, a green start dot and a checkered end dot; tap one for its name and distance. Recording is started from the <strong>Record Track</strong> button in the tool stack. Everything about them &mdash; recording, Auto-Pause, waypoints, graphs, trimming and splitting, Apple Health &mdash; is on the <a href="tracks.html">Tracks</a> page.</p>
 
         <h2 id="view-types">View Types</h2>
         <p>Beyond the default live view, the map can show many different sets of caches. These are the map view types:</p>
@@ -199,7 +232,7 @@
         </div>
 
         <h2 id="compass">Navigating to a Cache</h2>
-        <p>From a cache&rsquo;s details, choose to navigate. The <strong>Navigate to Cache</strong> screen draws a direct line to the target and shows distance, bearing and accuracy alongside a compass arrow &mdash; ideal for the final approach where street maps run out. Related waypoints appear with a distinct symbol per <a href="waypoints.html#waypoint-types">type</a>; a generic waypoint is a plain red pin, and multiples of one type are numbered (P01, P02 and so on). Other caches within 5&nbsp;miles are shown. You can switch the target, zoom to fit both you and the cache, peek at <strong>Google Street View</strong> for terrain (this requires the Google&nbsp;Maps app installed), or set a <a href="settings.html#proximity">proximity alert</a> that fires even with the screen locked. To drive there, hand off to an external app &mdash; see <a href="#routing-apps">routing apps</a> below.</p>
+        <p>From a cache&rsquo;s details, choose to navigate. The <strong>Navigate to Cache</strong> screen draws a direct line to the target and shows distance, bearing and accuracy alongside a compass arrow &mdash; ideal for the final approach where street maps run out. Related waypoints appear with a distinct symbol per <a href="waypoints.html#waypoint-types">type</a>; a generic waypoint is a plain red pin, and multiples of one type are numbered (P01, P02 and so on). Other caches within 5&nbsp;miles are shown too; to see only the target and its waypoints, turn on <strong>Hide Nearby Caches</strong> under <a href="settings.html#map-options">Settings &rsaquo; Map Options &amp; Navigation</a>. You can switch the target, zoom to fit both you and the cache, peek at <strong>Google Street View</strong> for terrain (this requires the Google&nbsp;Maps app installed), or set a <a href="settings.html#proximity">proximity alert</a> that fires even with the screen locked. To drive there, hand off to an external app &mdash; see <a href="#routing-apps">routing apps</a> below.</p>
         <p>The <strong>Map / Compass</strong> toggle at the top of the Navigate screen switches to a full-screen <strong>compass</strong>: a red arrow on the compass ring points toward the cache while the centre shows the distance, elevation, bearing and GPS accuracy, with your current and destination coordinates listed at the bottom.</p>
         <div class="shots">
         <figure class="shot" style="width:420px"><img loading="lazy" src="assets/screenshots/navigate-button-crop.png" alt="The circular navigate button next to Log Geocache at the bottom of a cache's details." width="420"><figcaption>The navigate button (circled) sits next to <strong>Log Geocache</strong> at the bottom of a cache&rsquo;s details.</figcaption></figure>
@@ -207,6 +240,23 @@
         <div class="shots">
         <figure class="shot" style="width:440px"><img loading="lazy" src="assets/screenshots/navigate-map-crop.jpg" alt="The Navigate to Cache map with a direct line drawn from your location to the cache and the distance shown at the top." width="440"><figcaption>The Navigate to Cache map draws a direct line from your location to the cache, with the distance at the top.</figcaption></figure>
         <figure class="shot"><img loading="lazy" src="assets/screenshots/navigate-compass.png" alt="The Compass view of the Navigate screen: a red arrow points toward the cache, with distance, elevation, bearing and accuracy in the centre and current and destination coordinates at the bottom." width="248"><figcaption>The Compass view &mdash; the red arrow points toward the cache, with distance, elevation, bearing and accuracy in the centre.</figcaption></figure>
+        </div>
+
+        <h2 id="proximity-live-activity">Proximity Alert Live Activity</h2>
+<div class="shots">
+<figure class="shot" style="width:330px"><img loading="lazy" src="assets/screenshots/proximity-live-activity-crop.png" alt="The Proximity Alert Live Activity on the Lock Screen while navigating to a cache." width="330"><figcaption>The Proximity Alert Live Activity on the Lock Screen while navigating to a cache.</figcaption></figure>
+<figure class="shot" style="width:330px"><img loading="lazy" src="assets/screenshots/proximity-dynamic-island-crop.png" alt="Dynamic Island: the distance to the cache." width="330"><figcaption>Dynamic Island: the distance to the cache.</figcaption></figure>
+<figure class="shot" style="width:330px"><img loading="lazy" src="assets/screenshots/proximity-dynamic-island-expanded-crop.png" alt="Touch and hold the Dynamic Island for the cache name." width="330"><figcaption>Touch and hold the Dynamic Island for the cache name.</figcaption></figure>
+</div>
+        <p>When <a href="settings.html#proximity">Proximity Alert</a> is running, Cachly shows a <strong>Live Activity</strong> so the distance is in view even when your iPhone is locked or you are in another app. There is nothing to switch on: it starts whenever proximity alerts start and ends when they stop.</p>
+        <ul>
+          <li><strong>Navigating to a cache</strong> &mdash; the Lock Screen card shows <em>Navigating to</em>, the cache name and the <strong>distance to it</strong>, updating as you move. In the Dynamic Island the distance sits beside the Cachly pin; touch and hold the island to see the cache name as well.</li>
+          <li><strong>On the Live map or an offline list&rsquo;s map</strong> &mdash; there is no single target, so the card shows the distance at which alerts fire (<em>Alerts within</em> your <a href="settings.html#proximity">Proximity Distance</a>).</li>
+        </ul>
+        <p>Proximity alerts are turned on per screen under <span class="ui-path">Settings &rsaquo; Proximity Alert &rsaquo; Enable Proximity Alert</span> (<strong>Live</strong>, <strong>Offline Lists</strong>, <strong>Navigate to Cache</strong>), or by long-pressing the <strong>Proximity Alert</strong> button in the <a href="#map-controls">tool stack</a>. If you are <a href="tracks.html#live-activity">recording a track</a> at the same time, the two share one Live Activity: the recording card gains the <em>Navigating to</em> row.</p>
+        <div class="callout note">
+          <span class="callout-icon" aria-hidden="true">&#128241;</span>
+          <div class="callout-body">Live Activities need iOS&nbsp;16.2 or later and must be allowed for Cachly in <strong>iOS Settings &rsaquo; Apps &rsaquo; Cachly &rsaquo; Live Activities</strong>. On iPhones without a Dynamic Island the Live Activity appears on the Lock Screen only.</div>
         </div>
 
         <h2 id="routing-apps">Routing Apps &amp; the Navigation Menu</h2>
@@ -236,7 +286,7 @@
             <tr><td><strong>HERE WeGo</strong></td><td><code>here-route://</code></td><td>Detected with <code>here-route://</code>, then opened as <code>here-location://lat,lon</code>.</td></tr>
             <tr><td><strong>TomTom</strong></td><td><code>tomtomhome://</code></td><td><code>tomtomhome://geo:action=show&amp;lat=&amp;long=&amp;name=</code></td></tr>
             <tr><td><strong>TomTom Go</strong></td><td><code>tomtomgo://</code></td><td><code>tomtomgo://x-callback-url/navigate?destination=lat,lon</code></td></tr>
-            <tr><td><strong>Mapy.cz</strong></td><td><code>szn-mapy://</code></td><td>Detected with <code>szn-mapy://</code>, then opened as the web link <code>https://mapy.cz/zakladni?q=lat,lon</code>.</td></tr>
+            <tr><td><strong>Mapy.com</strong> (formerly Mapy.cz)</td><td><code>szn-mapy://</code></td><td>Detected with <code>szn-mapy://</code>, then opened as the web link <code>https://mapy.com/zakladni?q=lat,lon</code>.</td></tr>
             <tr><td><strong>Waze</strong></td><td><code>waze://</code></td><td><code>waze://?ll=lat,lon&amp;navigate=yes</code> &mdash; starts navigation straight away.</td></tr>
             <tr><td><strong>Guru Maps</strong></td><td><code>galileo://</code></td><td><code>galileo://lat,lon</code></td></tr>
             <tr><td><strong>GPS Navigation &ndash; Scout</strong></td><td><code>hybridnavigation://</code></td><td><code>hybridnavigation://cmd=mapOverview&amp;latitude=&amp;longitude=&amp;addr1=name&amp;addr2=GC code&amp;addr3=</code></td></tr>
@@ -250,7 +300,7 @@
         </table>
         <div class="callout tip">
           <span class="callout-icon" aria-hidden="true">&#128161;</span>
-          <div class="callout-body">Apps differ in what they do with the link. Waze, TomTom Go, Sygic, Magic Earth and Organic Maps begin routing; Gaia GPS, Pocket Earth, OsmAnd, Topo Maps, Guru and Mapy.cz simply show the spot on their map &mdash; useful when you want offline topo detail rather than turn-by-turn.</div>
+          <div class="callout-body">Apps differ in what they do with the link. Waze, TomTom Go, Sygic, Magic Earth and Organic Maps begin routing; Gaia GPS, Pocket Earth, OsmAnd, Topo Maps, Guru and Mapy.com simply show the spot on their map &mdash; useful when you want offline topo detail rather than turn-by-turn.</div>
         </div>
 
         <h2 id="searching">Searching the Map</h2>
