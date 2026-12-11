@@ -1,6 +1,6 @@
 {
  "version": 1,
- "hash": "e9fdf245d7",
+ "hash": "7dc6eec42c",
  "articles": [
   {
    "id": "getting-started",
@@ -196,7 +196,7 @@
    "title": "What's New",
    "section": "Reference & Help",
    "url": "whats-new.html",
-   "lead": "The current version of Cachly is 8.3, released December 11, 2026. Here’s what’s new in Cachly 8.3 and what earlier releases brought."
+   "lead": "The current version of Cachly is 8.3, released December 13, 2026. Here’s what’s new in Cachly 8.3 and what earlier releases brought."
   }
  ]
 }
