@@ -52,7 +52,7 @@ cachly-website/
 ## Links
 
 - [App Store](https://apps.apple.com/app/id645384141)
-- [Help Portal](https://help.cachly.com)
+- [Help Portal](https://www.cachly.com/docs/)
 - [Forums](https://www.cach.ly/support/)
 - [Facebook Group](https://www.facebook.com/groups/CachlyUsers/)
 - [GitHub Issues](https://github.com/CachlyApp/cachly-issues)
