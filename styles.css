@@ -3076,3 +3076,92 @@ details.changelog p {
 @media (prefers-reduced-motion: reduce) {
     .clipping:hover { transform: rotate(-1deg); }
 }
+
+/* Mentions: NYT clipping headline, card extras and the More sightings list */
+.subpage-content .clipping-headline {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: clamp(1.6rem, 4vw, 2.2rem);
+    font-weight: 700;
+    line-height: 1.15;
+    margin: 6px 0 4px;
+    color: #1c1c1c;
+}
+
+.subpage-content .clipping-byline {
+    margin: 0 0 14px;
+    font-size: 0.85rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #555;
+}
+
+.mention-waypoint { font-size: 0.85rem; }
+
+.mention-also {
+    font-size: 0.85rem;
+    color: var(--text-light);
+}
+
+.subpage-content .mention-also a {
+    margin-left: 4px;
+    font-weight: 600;
+}
+
+.mention-foot .mention-link { margin-left: auto; }
+
+.subpage-content .mentions-more-heading { margin-top: 72px; }
+
+.subpage-content ul.mentions-more {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0 0;
+    border-top: 2px solid var(--text-primary);
+}
+
+.subpage-content .mentions-more li {
+    display: grid;
+    grid-template-columns: 110px 170px 1fr;
+    gap: 16px;
+    align-items: baseline;
+    margin: 0;
+    padding: 14px 4px;
+    border-bottom: 1px dashed var(--gray-200);
+    font-size: 0.98rem;
+}
+
+.mentions-more time {
+    font-variant-numeric: tabular-nums;
+    color: var(--text-light);
+    font-size: 0.88rem;
+}
+
+.mentions-more-src {
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.subpage-content .mentions-more-title a { text-decoration: none; font-weight: 500; }
+.subpage-content .mentions-more-title a:hover { text-decoration: underline; }
+
+.mentions-more-lang {
+    display: inline-block;
+    margin-left: 8px;
+    padding: 1px 7px;
+    border-radius: 50px;
+    background: var(--cachly-green-pale);
+    color: var(--cachly-green-dark);
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    vertical-align: middle;
+}
+
+.mentions-more-en {
+    display: block;
+    font-size: 0.85rem;
+    color: var(--text-light);
+}
+
+@media (max-width: 600px) {
+    .subpage-content .mentions-more li { grid-template-columns: 1fr; gap: 2px; }
+}
