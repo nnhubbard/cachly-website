@@ -2663,75 +2663,18 @@ details.changelog p {
 }
 
 /* ===== Mentions page ("Cachly in the News" logbook) ===== */
-.mentions-hero {
-    position: relative;
-    overflow: hidden;
-    padding: 150px 0 70px;
-    text-align: center;
-    color: var(--white);
-    background: radial-gradient(ellipse at 80% 20%, var(--cachly-green-light) 0%, transparent 55%),
-                linear-gradient(160deg, var(--cachly-green-dark) 0%, #1d5f30 100%);
-}
-
-.mentions-topo {
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    color: rgba(255, 255, 255, 0.14);
-}
-
-.mentions-trail {
-    stroke: #ffd65a;
-    animation: mentions-march 1.6s linear infinite;
-}
-
-@keyframes mentions-march { to { stroke-dashoffset: -32; } }
-
-.mentions-pin { fill: #ffd65a; }
-
-.mentions-pin-pulse {
-    fill: rgba(255, 214, 90, 0.35);
-    transform-origin: center;
-    transform-box: fill-box;
-    animation: mentions-pulse 2s ease-out infinite;
-}
-
-@keyframes mentions-pulse {
-    from { transform: scale(0.4); opacity: 1; }
-    to { transform: scale(1.6); opacity: 0; }
-}
-
-.mentions-hero-inner { position: relative; }
-
-.mentions-hero .section-label {
-    background: rgba(255, 255, 255, 0.16);
-    color: var(--white);
-}
-
-.mentions-hero h1 {
-    font-size: clamp(2.4rem, 6vw, 3.6rem);
-    font-weight: 800;
-    line-height: 1.1;
-    margin-bottom: 16px;
-}
-
-.mentions-hero .subpage-lead { color: rgba(255, 255, 255, 0.9); }
-
 .mentions-counter {
     display: inline-flex;
     gap: 4px;
-    margin-top: 36px;
-    padding: 6px;
-    background: rgba(0, 0, 0, 0.22);
-    border-radius: var(--border-radius);
+    margin-top: 32px;
 }
 
 .mentions-counter div {
     min-width: 104px;
-    padding: 10px 16px;
-    background: rgba(255, 255, 255, 0.08);
-    border-radius: 8px;
+    padding: 12px 18px;
+    background: var(--white);
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow-sm);
 }
 
 .mentions-counter dd {
@@ -2740,6 +2683,7 @@ details.changelog p {
     font-weight: 800;
     font-variant-numeric: tabular-nums;
     line-height: 1;
+    color: var(--cachly-green);
 }
 
 .mentions-counter div { display: flex; flex-direction: column; gap: 6px; }
@@ -2749,7 +2693,7 @@ details.changelog p {
     font-weight: 600;
     letter-spacing: 0.12em;
     text-transform: uppercase;
-    opacity: 0.8;
+    color: var(--text-light);
 }
 
 .subpage-content .mentions-heading { margin-top: 0; }
@@ -2973,7 +2917,6 @@ details.changelog p {
 }
 
 @media (prefers-reduced-motion: reduce) {
-    .mentions-trail, .mentions-pin-pulse { animation: none; }
     .mention-card:hover { transform: none; }
 }
 
@@ -3095,7 +3038,13 @@ details.changelog p {
     color: #555;
 }
 
-.mention-waypoint { font-size: 0.85rem; }
+.mention-log:not(.mention-log-next) .mention-waypoint::after {
+    content: "";
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: var(--white);
+}
 
 .mention-also {
     font-size: 0.85rem;

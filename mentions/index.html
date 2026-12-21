@@ -91,30 +91,10 @@
         </div>
     </nav>
 
-    <!-- Page Hero: a topo map with a trail leading to the logbook -->
-    <header class="mentions-hero">
-        <svg class="mentions-topo" viewBox="0 0 1200 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-            <g fill="none" stroke="currentColor" stroke-width="1.2">
-                <path d="M-50 420 C 150 360, 260 470, 430 400 S 720 300, 860 360 S 1100 460, 1260 380"/>
-                <path d="M-50 380 C 140 320, 270 430, 440 360 S 710 260, 870 320 S 1100 420, 1260 340"/>
-                <path d="M-50 340 C 130 280, 280 390, 450 320 S 700 220, 880 280 S 1100 380, 1260 300"/>
-                <path d="M-50 300 C 120 240, 290 350, 460 280 S 690 180, 890 240 S 1100 340, 1260 260"/>
-                <path d="M-50 120 C 120 160, 220 60, 380 110 S 620 200, 760 130 S 1040 40, 1260 110"/>
-                <path d="M-50 80 C 130 120, 230 20, 390 70 S 630 160, 770 90 S 1040 0, 1260 70"/>
-                <ellipse cx="960" cy="150" rx="120" ry="60"/>
-                <ellipse cx="960" cy="150" rx="80" ry="38"/>
-                <ellipse cx="960" cy="150" rx="40" ry="18"/>
-                <ellipse cx="210" cy="200" rx="90" ry="42"/>
-                <ellipse cx="210" cy="200" rx="50" ry="22"/>
-            </g>
-            <path class="mentions-trail" d="M60 505 C 260 470, 420 510, 620 495 S 880 480, 920 360 S 930 200, 960 150" fill="none" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 14"/>
-            <g class="mentions-pin" transform="translate(960 150)">
-                <circle r="26" class="mentions-pin-pulse"/>
-                <circle r="11"/>
-            </g>
-        </svg>
-        <div class="container mentions-hero-inner">
-            <span class="section-label">Mentions</span>
+    <!-- Page Hero -->
+    <header class="subpage-hero">
+        <div class="container">
+            <span class="section-label">In the News</span>
             <h1>Cachly in the News</h1>
             <p class="subpage-lead">From The New York Times to Geocaching HQ&rsquo;s own blog: every time Cachly turns up in an article, review, podcast or roundup, we log the find here.</p>
             <dl class="mentions-counter" aria-label="Logbook totals">
@@ -130,7 +110,7 @@
         <div class="container-narrow">
         <section class="mention-featured" id="new-york-times" data-date="2021-01-02" data-lang="en" aria-labelledby="nyt-heading">
             <div class="clipping">
-                <span class="clipping-ribbon">Featured find<span class="find-no"></span></span>
+                <span class="clipping-ribbon">Featured find</span>
                 <div class="clipping-masthead">
                     <span class="clipping-paper" id="nyt-heading">The New York Times</span>
                     <span class="clipping-dateline"><span>At Home</span><time datetime="2021-01-02">Saturday, January 2, 2021</time></span>
@@ -149,7 +129,7 @@
         </section>
 
         <h2 id="logbook" class="mentions-heading">The logbook</h2>
-        <p class="mentions-intro">Newest finds first. Quotes stay in the language they were written in; tap <strong>Translate</strong> to read them in English. Pins are numbered like a find count, oldest first.</p>
+        <p class="mentions-intro">Newest finds first. Quotes stay in the language they were written in; tap <strong>Translate</strong> to read them in English.</p>
 
         <ol class="mentions-trail-list">
             <li class="mention-log" id="fragfitty-geocaching-apps" data-date="2026-12-21" data-lang="de">
@@ -798,7 +778,7 @@
 
     <script>
     (function () {
-        // Keep the hero counters and find numbers in step with the entries.
+        // Keep the hero counters in step with the entries.
         // Every find carries data-date (YYYY[-MM[-DD]]) and data-lang.
         var finds = Array.prototype.slice.call(document.querySelectorAll('main [data-date][data-lang]'));
         var langs = {}, years = [];
@@ -814,15 +794,6 @@
         Object.keys(totals).forEach(function (k) {
             var el = document.querySelector('[data-count="' + k + '"]');
             if (el) el.textContent = totals[k];
-        });
-
-        // Number finds oldest-first, like a cacher's find count.
-        var ordered = finds.slice().sort(function (a, b) {
-            return a.getAttribute('data-date') < b.getAttribute('data-date') ? -1 : 1;
-        });
-        ordered.forEach(function (f, i) {
-            var n = f.querySelector('.mention-waypoint, .find-no');
-            if (n) n.textContent = n.classList.contains('find-no') ? ' \u00b7 #' + (i + 1) : (i + 1);
         });
 
         // Translate toggle: swap each translatable element's text with its data-en copy.
