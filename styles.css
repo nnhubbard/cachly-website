@@ -2976,3 +2976,103 @@ details.changelog p {
     .mentions-trail, .mentions-pin-pulse { animation: none; }
     .mention-card:hover { transform: none; }
 }
+
+/* Mentions: featured newspaper clipping */
+.mention-featured { margin: 0 0 64px; }
+
+.clipping {
+    position: relative;
+    padding: 40px 44px 32px;
+    background: #f7f3e8;
+    color: #1c1c1c;
+    font-family: Georgia, 'Times New Roman', serif;
+    box-shadow: var(--shadow-lg);
+    transform: rotate(-1deg);
+    clip-path: polygon(0 1%, 4% 0, 9% 1.2%, 15% 0.2%, 22% 1%, 30% 0, 38% 1.1%, 47% 0.3%, 55% 1%, 63% 0, 71% 0.9%, 79% 0.2%, 86% 1.1%, 93% 0.1%, 100% 0.8%, 99.4% 50%, 100% 99%, 94% 100%, 87% 99%, 79% 100%, 70% 99.2%, 61% 100%, 52% 99%, 43% 100%, 34% 99.1%, 25% 100%, 16% 99%, 8% 100%, 0 99.3%, 0.6% 50%);
+    transition: transform var(--transition-normal);
+}
+
+.clipping:hover { transform: rotate(0deg) scale(1.01); }
+
+.clipping-ribbon {
+    position: absolute;
+    top: 18px;
+    right: -6px;
+    padding: 6px 18px 6px 14px;
+    background: #ffd65a;
+    color: #3d2f00;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.75rem;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.clipping-masthead {
+    text-align: center;
+    border-bottom: 3px double #1c1c1c;
+    padding: 18px 0 10px;
+    margin-bottom: 22px;
+}
+
+.clipping-paper {
+    display: block;
+    font-size: clamp(1.7rem, 5vw, 2.6rem);
+    font-weight: 700;
+    letter-spacing: -0.01em;
+}
+
+.clipping-dateline {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 12px;
+    padding-top: 6px;
+    border-top: 1px solid #1c1c1c;
+    font-size: 0.8rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.clipping-body { position: relative; padding-right: 64px; }
+
+.subpage-content .clipping-kicker {
+    margin: 0;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--cachly-green-dark);
+}
+
+.subpage-content .clipping-lede {
+    margin: 6px 0 0;
+    font-size: clamp(1.3rem, 3vw, 1.7rem);
+    line-height: 1.35;
+    color: #1c1c1c;
+}
+
+.clipping-pin { position: absolute; right: 0; top: 50%; transform: translateY(-50%); }
+
+.subpage-content a.clipping-link {
+    display: inline-block;
+    margin-top: 24px;
+    font-family: 'Inter', sans-serif;
+    font-weight: 700;
+    color: #1c1c1c;
+    text-decoration: none;
+    border-bottom: 2px solid #ffd65a;
+}
+
+.subpage-content a.clipping-link:hover { color: var(--cachly-green-dark); }
+
+@media (max-width: 600px) {
+    .clipping { padding: 48px 22px 24px; transform: none; }
+    .clipping-dateline { flex-direction: column; gap: 2px; align-items: center; }
+    .clipping-pin { display: none; }
+    .clipping-body { padding-right: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .clipping:hover { transform: rotate(-1deg); }
+}

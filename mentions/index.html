@@ -115,11 +115,11 @@
         <div class="container mentions-hero-inner">
             <span class="section-label">Mentions</span>
             <h1>Cachly in the Wild</h1>
-            <p class="subpage-lead">Every time Cachly turns up in an article, review or roundup somewhere on the web, we log the find here.</p>
+            <p class="subpage-lead">From The New York Times to a German app roundup: every time Cachly turns up in an article, review or roundup, we log the find here.</p>
             <dl class="mentions-counter" aria-label="Logbook totals">
-                <div><dt>Finds</dt><dd data-count="finds">1</dd></div>
-                <div><dt>Countries</dt><dd data-count="countries">1</dd></div>
-                <div><dt>Languages</dt><dd data-count="languages">1</dd></div>
+                <div><dt>Finds</dt><dd data-count="finds">2</dd></div>
+                <div><dt>Countries</dt><dd data-count="countries">2</dd></div>
+                <div><dt>Languages</dt><dd data-count="languages">2</dd></div>
             </dl>
         </div>
     </header>
@@ -127,12 +127,30 @@
     <!-- Page Content: the logbook -->
     <main class="subpage-content mentions-content">
         <div class="container-narrow">
+        <section class="mention-featured" id="new-york-times" data-country="US" data-lang="en" aria-labelledby="nyt-heading">
+            <div class="clipping">
+                <span class="clipping-ribbon">Featured find &middot; #1</span>
+                <div class="clipping-masthead">
+                    <span class="clipping-paper" id="nyt-heading">The New York Times</span>
+                    <span class="clipping-dateline"><span>At Home</span><time datetime="2021-01-02">Saturday, January 2, 2021</time></span>
+                </div>
+                <div class="clipping-body">
+                    <p class="clipping-kicker">Geocaching</p>
+                    <p class="clipping-lede">When the world stayed close to home, The New York Times sent readers outside on a treasure hunt&nbsp;&mdash; and Cachly was one of the apps it pointed them to.</p>
+                    <div class="clipping-pin" aria-hidden="true">
+                        <svg viewBox="0 0 48 64" width="40" height="54"><path d="M24 0C10.7 0 0 10.7 0 24c0 18 24 40 24 40s24-22 24-40C48 10.7 37.3 0 24 0z" fill="#31a350"/><circle cx="24" cy="23" r="9" fill="#fff"/></svg>
+                    </div>
+                </div>
+                <a href="https://www.nytimes.com/2021/01/02/at-home/geocaching.html" target="_blank" rel="noopener" class="clipping-link">Read it in The New York Times <span aria-hidden="true">&#8599;</span></a>
+            </div>
+        </section>
+
         <h2 id="logbook" class="mentions-heading">The logbook</h2>
         <p class="mentions-intro">Newest finds first. Quotes stay in the language they were written in; tap <strong>Translate</strong> to read them in English.</p>
 
         <ol class="mentions-trail-list">
             <li class="mention-log" id="fragfitty-geocaching-apps" data-country="DE" data-lang="de">
-                <span class="mention-waypoint" aria-hidden="true">1</span>
+                <span class="mention-waypoint" aria-hidden="true">2</span>
                 <article class="mention-card">
                     <span class="mention-stamp" aria-hidden="true">Found it</span>
                     <header class="mention-head">
@@ -191,7 +209,7 @@
     <script>
     (function () {
         // Keep the hero counters in step with the logbook entries.
-        var logs = document.querySelectorAll('.mention-log[data-lang]');
+        var logs = document.querySelectorAll('[data-lang]:not(html)');
         var uniq = function (attr) {
             var s = {};
             logs.forEach(function (l) { s[l.getAttribute(attr)] = 1; });
