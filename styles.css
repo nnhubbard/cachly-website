@@ -1453,6 +1453,7 @@ ul {
 
 .footer-badge {
     height: 40px;
+    width: auto;
     opacity: 0.8;
 }
 
