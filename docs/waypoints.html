@@ -65,7 +65,7 @@
  ]
 }
   </script>
-  <link rel="stylesheet" href="assets/cachly-docs.css?v=11">
+  <link rel="stylesheet" href="assets/cachly-docs.css?v=12">
 </head>
 <body data-page="waypoints">
   <header class="doc-header">
@@ -88,7 +88,7 @@
         <p class="doc-lead">Waypoints are extra points tied to a cache &mdash; parking, trailheads, puzzle stages and your own additions. This page covers entering coordinates, the formats Cachly supports, and projecting a new coordinate from a bearing and distance.</p>
         <h2 id="kinds">Cache vs. User Waypoints</h2>
 <div class="shots">
-<figure class="shot"><img loading="lazy" src="assets/screenshots/24-waypoints.png" alt="A cache&amp;rsquo;s waypoints, with the User/Cache toggle and each waypoint&amp;rsquo;s coordinates." width="248"><figcaption>A cache&rsquo;s waypoints, with the User/Cache toggle and each waypoint&rsquo;s coordinates.</figcaption></figure>
+<figure class="shot"><img loading="lazy" src="assets/screenshots/24-waypoints.png" alt="A cache&amp;rsquo;s waypoints, with the User/Cache toggle and each waypoint&amp;rsquo;s coordinates." width="248" height="539"><figcaption>A cache&rsquo;s waypoints, with the User/Cache toggle and each waypoint&rsquo;s coordinates.</figcaption></figure>
 </div>
         <ul>
           <li><strong>Cache waypoints</strong> were added to the cache by its owner &mdash; parking, trailhead, reference points, and the stages of multi-caches.</li>
@@ -101,16 +101,16 @@
         <h2 id="waypoint-types">Waypoint Types &amp; Pins</h2>
         <p>Each cache waypoint carries a type that sets its map pin; your own <strong>user waypoints</strong> are shown in <strong>blue</strong> and can be tapped to read their description. When a cache has more than one waypoint of a kind, its pin adds a small bar with the waypoint number &mdash; <strong>P0</strong>, <strong>P1</strong> for multiple parking waypoints, for example.</p>
         <ul class="icon-grid">
-          <li><span class="swatch"><img loading="lazy" src="assets/icons/waypoint-parking.png" alt="Parking waypoint"></span><span class="cap">Parking</span></li>
-          <li><span class="swatch"><img loading="lazy" src="assets/icons/waypoint-trailhead.png" alt="Trailhead waypoint"></span><span class="cap">Trailhead</span></li>
-          <li><span class="swatch"><img loading="lazy" src="assets/icons/waypoint-reference-point.png" alt="Reference point waypoint"></span><span class="cap">Reference Point</span></li>
-          <li><span class="swatch"><img loading="lazy" src="assets/icons/waypoint-final.png" alt="Final location waypoint"></span><span class="cap">Final Location</span></li>
-          <li><span class="swatch"><img loading="lazy" src="assets/icons/waypoint-physical.png" alt="Physical stage waypoint"></span><span class="cap">Physical Stage</span></li>
-          <li><span class="swatch"><img loading="lazy" src="assets/icons/waypoint-virtual.png" alt="Virtual stage waypoint"></span><span class="cap">Virtual Stage</span></li>
+          <li><span class="swatch"><img loading="lazy" src="assets/icons/waypoint-parking.png" alt="Parking waypoint" width="80" height="80"></span><span class="cap">Parking</span></li>
+          <li><span class="swatch"><img loading="lazy" src="assets/icons/waypoint-trailhead.png" alt="Trailhead waypoint" width="80" height="80"></span><span class="cap">Trailhead</span></li>
+          <li><span class="swatch"><img loading="lazy" src="assets/icons/waypoint-reference-point.png" alt="Reference point waypoint" width="80" height="80"></span><span class="cap">Reference Point</span></li>
+          <li><span class="swatch"><img loading="lazy" src="assets/icons/waypoint-final.png" alt="Final location waypoint" width="80" height="80"></span><span class="cap">Final Location</span></li>
+          <li><span class="swatch"><img loading="lazy" src="assets/icons/waypoint-physical.png" alt="Physical stage waypoint" width="80" height="80"></span><span class="cap">Physical Stage</span></li>
+          <li><span class="swatch"><img loading="lazy" src="assets/icons/waypoint-virtual.png" alt="Virtual stage waypoint" width="80" height="80"></span><span class="cap">Virtual Stage</span></li>
         </ul>
 
         <h2 id="formats">Coordinate Formats</h2>
-        <figure class="shot" style="float:right;margin:0 0 12px 18px"><img loading="lazy" src="assets/screenshots/coord-format-menu.png" alt="The coordinate picker with its format menu open" width="248"><figcaption>The coordinate picker&rsquo;s &#8943; menu: five input formats plus Current Location, Copy and Paste.</figcaption></figure>
+        <figure class="shot" style="float:right;margin:0 0 12px 18px"><img loading="lazy" src="assets/screenshots/coord-format-menu.png" alt="The coordinate picker with its format menu open" width="248" height="539"><figcaption>The coordinate picker&rsquo;s &#8943; menu: five input formats plus Current Location, Copy and Paste.</figcaption></figure>
         <p>The same point can be written several ways. Cachly&rsquo;s coordinate picker offers <strong>five</strong> input formats, switchable any time from the <strong>&#8943;</strong> menu &mdash; your choice is remembered for next time:</p>
         <table>
           <thead><tr><th>Format</th><th>Example</th><th>Notes</th></tr></thead>
@@ -133,7 +133,7 @@
 
         <h2 id="projection">Coordinate Projection</h2>
         <div class="shots">
-        <figure class="shot" style="width:440px"><img loading="lazy" src="assets/screenshots/add-projection-crop.png" alt="The Add Projection screen: Direction 145 degrees, Distance 308, Unit Meters, and the resulting coordinate shown below." width="440"><figcaption>Add Projection &mdash; enter a direction and distance, and the projected coordinate appears under <strong>Result</strong>.</figcaption></figure>
+        <figure class="shot" style="width:440px"><img loading="lazy" src="assets/screenshots/add-projection-crop.png" alt="The Add Projection screen: Direction 145 degrees, Distance 308, Unit Meters, and the resulting coordinate shown below." width="440" height="340"><figcaption>Add Projection &mdash; enter a direction and distance, and the projected coordinate appears under <strong>Result</strong>.</figcaption></figure>
         </div>
         <p>Many puzzle and multi-caches give you a starting point plus a <strong>bearing</strong> and <strong>distance</strong> (&ldquo;go 145&deg; for 308&nbsp;m&rdquo;). Cachly&rsquo;s projection tool calculates the destination for you. Open it from the <strong>Tools</strong> section of the <a href="#kinds">Add Waypoint</a> screen (<strong>Project Coordinate</strong>); it projects from whatever coordinate is currently in the waypoint&rsquo;s picker, so set that first &mdash; the <strong>Geocache Location</strong> or <strong>Current Location</strong> preset, or a coordinate you typed. Then fill in:</p>
         <ol>
