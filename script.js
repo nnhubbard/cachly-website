@@ -225,6 +225,25 @@ document.addEventListener('DOMContentLoaded', function() {
         });
     });
 
+    // ===== Map Style Switcher =====
+    const mapStyleShot = document.getElementById('mapStyleShot');
+    const mapStyleChips = document.querySelectorAll('.map-style-chip');
+
+    mapStyleChips.forEach(chip => {
+        const source = `images/screenshots/map-style-${chip.dataset.mapStyle}.webp`;
+
+        // Fetch the picture early, so the map changes at once on click
+        const preload = () => { new Image().src = source; };
+        chip.addEventListener('pointerenter', preload, { once: true });
+        chip.addEventListener('focus', preload, { once: true });
+
+        chip.addEventListener('click', function() {
+            mapStyleChips.forEach(other => other.setAttribute('aria-pressed', String(other === chip)));
+            mapStyleShot.src = source;
+            mapStyleShot.alt = `Geocaches near Camas, Washington on a Cachly offline map in the ${chip.textContent} map style`;
+        });
+    });
+
     // ===== Screenshot Carousel =====
     const carouselContainer = document.getElementById('screenshotCarousel');
     const carousel = carouselContainer ? carouselContainer.querySelector('.carousel') : null;
